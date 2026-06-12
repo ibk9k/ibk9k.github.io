@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Ibrahim Kazmi, a software developer and computer science undergraduate focused on AI, data analysis, and modern web applications."
+    />
+    <title>Ibrahim Kazmi | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ibrahim Kazmi home">
+        <div class="brand-img-wrapper">
+          <img class="brand-img" src="profile.jpg" alt="Ibrahim Kazmi" />
+        </div>
+        <span>Ibrahim Kazmi</span>
+      </a>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Developer | AI/ML Focus</p>
+          <h1>Building practical web and AI systems with clean execution.</h1>
+          <p class="hero-summary">
+            Computer Science undergraduate at FAST NUCES with hands-on experience in
+            Python, data analysis, AI algorithm implementation, and modern full-stack
+            development.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#work">View projects</a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="terminal-container" aria-hidden="true">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="btn-close"></span>
+                <span class="btn-minimize"></span>
+                <span class="btn-maximize"></span>
+              </div>
+              <span class="terminal-title">ikazmi@fast-nuces: ~</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="terminal-output">
+                <p class="terminal-welcome">Welcome to Ibrahim's Portfolio OS v1.0.0. Type <span class="terminal-highlight">'help'</span> to see available commands.</p>
+              </div>
+              <div class="terminal-input-line">
+                <span class="terminal-prompt">ikazmi@portfolio:~$</span>
+                <input type="text" id="terminal-input" autocomplete="off" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="Profile summary">
+          <div class="profile-visual" aria-hidden="true" id="profile-container">
+            <canvas id="neural-canvas"></canvas>
+            <div class="profile-img-wrapper">
+              <img class="profile-img" src="profile.jpg" alt="Ibrahim Kazmi" />
+            </div>
+          </div>
+          <dl class="profile-list">
+            <div>
+              <dt>Based in</dt>
+              <dd>Karachi, Pakistan</dd>
+            </div>
+            <div>
+              <dt>Current focus</dt>
+              <dd>AI/ML internship opportunities</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>B.Sc. Computer Science, FAST NUCES</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="quick-links section-shell" aria-label="Contact links">
+        <a href="mailto:ibrahim.kazmi.31@gmail.com">ibrahim.kazmi.31@gmail.com</a>
+        <a href="tel:+923182052417">+92 318 205 2417</a>
+        <a href="https://linkedin.com/in/ibrahim-kazmi-52346b1a0" target="_blank" rel="noreferrer">
+          LinkedIn
+        </a>
+        <a href="https://github.com/ibk9k" target="_blank" rel="noreferrer">GitHub</a>
+      </section>
+
+      <section class="section-shell split-section reveal" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects that connect algorithms, data, and user workflows.</h2>
+        </div>
+
+        <div>
+          <div class="filter-bar" aria-label="Project filters">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="ai">AI</button>
+            <button class="filter-button" type="button" data-filter="web">Web</button>
+            <button class="filter-button" type="button" data-filter="data">Data</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card" data-category="ai">
+              <div class="card-topline">
+                <span class="project-year">2025</span>
+                <div class="project-tags">
+                  <span class="badge">Python</span>
+                  <span class="badge">NumPy</span>
+                </div>
+              </div>
+              <h3>AI Algorithms Suite</h3>
+              <p>
+                Implemented A* pathfinding, a utility-based medical drone agent, and a
+                Genetic Algorithm for the Travelling Salesman Problem from scratch.
+              </p>
+              <p>
+                Benchmarked heuristic performance across multiple problem instances and
+                produced comparative analysis reports.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ibk9k" class="project-link" aria-label="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="web">
+              <div class="card-topline">
+                <span class="project-year">2024</span>
+                <div class="project-tags">
+                  <span class="badge">React</span>
+                  <span class="badge">TypeScript</span>
+                  <span class="badge">Supabase</span>
+                </div>
+              </div>
+              <h3>Gym Portal Management System</h3>
+              <p>
+                Developed a full-featured gym portal for member registration, attendance
+                tracking, subscription billing, and daily operations.
+              </p>
+              <p>
+                Implemented role-based access control and a real-time dashboard to reduce
+                manual administrative workload.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ibk9k" class="project-link" aria-label="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="data">
+              <div class="card-topline">
+                <span class="project-year">2024</span>
+                <div class="project-tags">
+                  <span class="badge">Python</span>
+                  <span class="badge">Pandas</span>
+                  <span class="badge">Matplotlib</span>
+                </div>
+              </div>
+              <h3>Cloud Network Simulation</h3>
+              <p>
+                Built a platform to simulate cloud network routing and analyze TCP
+                congestion control behavior.
+              </p>
+              <p>
+                Processed and visualized performance data across simulated topologies to
+                identify bottlenecks.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ibk9k" class="project-link" aria-label="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell skills-section reveal" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Technical Skills</p>
+          <h2>A balanced toolkit for web products, data systems, and AI prototypes.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-header">
+              <svg class="skill-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-badges">
+              <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C/C++</span><span>C#</span><span>PHP</span><span>SQL</span><span>NoSQL</span><span>Shell/Bash</span><span>HTML/CSS</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-header">
+              <svg class="skill-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
+              <h3>AI / ML</h3>
+            </div>
+            <div class="skill-badges">
+              <span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>LLM APIs</span><span>RAG pipelines</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-header">
+              <svg class="skill-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polygon points="2 17 12 22 22 17"></polygon><polygon points="2 12 12 17 22 12"></polygon></svg>
+              <h3>Frameworks</h3>
+            </div>
+            <div class="skill-badges">
+              <span>React</span><span>Next.js 14</span><span>Node.js</span><span>Express.js</span><span>React Native</span><span>Flask</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-header">
+              <svg class="skill-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+              <h3>Platforms</h3>
+            </div>
+            <div class="skill-badges">
+              <span>MongoDB</span><span>MySQL</span><span>Oracle Database</span><span>Firebase</span><span>Git/GitHub</span><span>Figma</span><span>Postman</span><span>Linux</span><span>Sanity CMS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell split-section reveal" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Professional exposure across software teams and client-facing delivery.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div>
+              <h3>Software Development Intern</h3>
+              <p class="muted">Code Foresight | Karachi, Pakistan</p>
+              <p>
+                Collaborated on active software projects, contributing to front-end
+                implementation tasks with modern web technologies while practicing
+                version control and agile team collaboration.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2024</div>
+            <div>
+              <h3>Freelance Web Developer</h3>
+              <p class="muted">Bright Future School | Karachi, Pakistan</p>
+              <p>
+                Designed and delivered the school's official website with a clean,
+                informative, mobile-friendly experience while coordinating requirements
+                directly with administration.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell education-section reveal">
+        <div class="section-heading compact">
+          <p class="eyebrow">Education</p>
+          <h2>Academic foundation</h2>
+        </div>
+        <div class="education-grid">
+          <article>
+            <span>Aug 2023 - Present</span>
+            <h3>B.Sc. Computer Science</h3>
+            <p>FAST NUCES, Karachi</p>
+            <p class="muted">
+              Data Structures, Operating Systems, Databases, Software Engineering, OOP,
+              Computer Networks, Artificial Intelligence, Deep Learning
+            </p>
+          </article>
+          <article>
+            <span>Jun 2023</span>
+            <h3>A Levels</h3>
+            <p>The City School P.A.F Chapter</p>
+            <p class="muted">Maths, Physics, Chemistry | Merit Scholarship: 100% | Grades: 2A, 1B</p>
+          </article>
+          <article>
+            <span>Jun 2021</span>
+            <h3>O Levels</h3>
+            <p>The City School P.A.F Chapter</p>
+            <p class="muted">Pre-Engineering with Add Maths | Grades: 2A*, 5A, 1B</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section reveal" id="contact">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Open to AI/ML internships and software development opportunities.</h2>
+          <p>
+            I am interested in contributing to data pipelines, model training, LLM
+            integration, and production-ready software alongside experienced teams.
+          </p>
+          <div class="contact-actions">
+            <button class="button button-primary" type="button" id="copy-email">Copy email</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          <div class="contact-details">
+            <a href="mailto:ibrahim.kazmi.31@gmail.com" class="contact-detail-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              ibrahim.kazmi.31@gmail.com
+            </a>
+            <a href="tel:+923182052417" class="contact-detail-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              +92 318 205 2417
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Ibrahim Kazmi</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
